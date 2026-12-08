@@ -2,25 +2,21 @@ package BAI_TAP;
 
 import java.util.ArrayList;
 
-interface TongTien {
-    double tinhTongTien();
-}
-
 public class main {
     public static void main(String[] args) {
         ArrayList<SACH> ds = new ArrayList<>();
-
         int n;
+        int chon;
+
+        System.out.printf("1. Sach giao khoa\n");
+        System.out.printf("2. Sach tham khao\n");
+        System.out.print("Chon loai sach: ");
+        chon = Integer.parseInt(SACH.sc.nextLine());
+
         System.out.print("Nhap so luong sach: ");
         n = Integer.parseInt(SACH.sc.nextLine());
 
         for (int i = 0; i < n; i++) {
-            System.out.println("\n1. Sach giao khoa");
-            System.out.println("2. Sach tham khao");
-            System.out.print("Chon loai sach: ");
-
-            int chon = Integer.parseInt(SACH.sc.nextLine());
-
             SACH s;
 
             if (chon == 1) {
@@ -43,6 +39,11 @@ public class main {
 
             SACH s = ds.get(i);
             s.xuat();
+
+            tong += s.tinhThanhTien();
         }
+
+        System.out.println("\n--------------------------------");
+        System.out.printf("Tong tien tat ca sach: %.0f VND\n", tong);
     }
 }

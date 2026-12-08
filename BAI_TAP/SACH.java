@@ -2,7 +2,7 @@ package BAI_TAP;
 
 import java.util.Scanner;
 
-class SACH {
+abstract class SACH implements IThanhtien {
     protected String maSach, tenSach, tacGia;
     protected int namXuatBan, soLuong;
     protected double donGia;
@@ -37,4 +37,7 @@ class SACH {
         System.out.println("Don gia: " + donGia);
         System.out.println("So luong: " + soLuong);
     }
+
+    @Override
+    public abstract double tinhThanhTien();
 }

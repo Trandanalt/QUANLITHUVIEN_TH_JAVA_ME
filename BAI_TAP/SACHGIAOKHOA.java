@@ -1,8 +1,8 @@
 package BAI_TAP;
 
-class SACHGIAOKHOA extends SACH implements TongTien {
+class SACHGIAOKHOA extends SACH {
     private String tinhTrang;
-
+    
     @Override
     public void nhap() {
         super.nhap();
@@ -12,7 +12,7 @@ class SACHGIAOKHOA extends SACH implements TongTien {
     }
 
     @Override
-    public double tinhTongTien() {
+    public double tinhThanhTien() {
         if (tinhTrang.equalsIgnoreCase("Moi")) {
             return soLuong * donGia;
         } else {
@@ -23,7 +23,6 @@ class SACHGIAOKHOA extends SACH implements TongTien {
     @Override
     public void xuat() {
         super.xuat();
-        System.out.println("Tinh trang: " + tinhTrang);
-        System.out.println("Tong tien: " + tinhTongTien());
+        System.out.println("Tong tien: " + tinhThanhTien());
     }
 }

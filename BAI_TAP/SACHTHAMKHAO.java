@@ -1,6 +1,6 @@
 package BAI_TAP;
 
-class SACHTHAMKHAO extends SACH implements TongTien {
+class SACHTHAMKHAO extends SACH {
     private double thue;
 
     @Override
@@ -12,7 +12,7 @@ class SACHTHAMKHAO extends SACH implements TongTien {
     }
 
     @Override
-    public double tinhTongTien() {
+    public double tinhThanhTien() {
         return soLuong * donGia + thue;
     }
 
@@ -20,6 +20,6 @@ class SACHTHAMKHAO extends SACH implements TongTien {
     public void xuat() {
         super.xuat();
         System.out.println("Thue: " + thue);
-        System.out.println("Tong tien: " + tinhTongTien());
+        System.out.println("Tong tien: " + tinhThanhTien());
     }
 }
