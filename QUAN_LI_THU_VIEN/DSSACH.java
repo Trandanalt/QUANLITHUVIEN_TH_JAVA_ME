@@ -1,4 +1,5 @@
-package BAI_KTHP;
+package QUAN_LI_THU_VIEN;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 import java.io.FileWriter;
@@ -231,7 +232,7 @@ public class DSSACH {
 
     public void ghiFile() {
         try {
-            FileWriter fw = new FileWriter("DanhSachSach.txt");
+            FileWriter fw = new FileWriter("DsSach.txt");
             PrintWriter pw = new PrintWriter(fw);
 
             for (int i = 0; i < dsSach.size(); i++) {
@@ -271,7 +272,7 @@ public class DSSACH {
 
     public void docFile() {
         try {
-            Scanner sc = new Scanner(new File("DanhSachSach.txt"));
+            Scanner sc = new Scanner(new File("DsSach.txt"));
 
             dsSach.clear();
 

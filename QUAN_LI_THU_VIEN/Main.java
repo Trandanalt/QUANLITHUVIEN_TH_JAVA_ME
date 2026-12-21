@@ -1,4 +1,5 @@
-package BAI_KTHP;
+package QUAN_LI_THU_VIEN;
+
 import java.util.Scanner;
 
 public class Main {
